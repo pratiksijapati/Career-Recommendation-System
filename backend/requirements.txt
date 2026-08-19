@@ -1,0 +1,24 @@
+# =============================================
+# Backend Dependencies — FastAPI + ML Stack
+# =============================================
+
+# FastAPI — web framework for building APIs
+fastapi==0.111.0
+
+# Uvicorn — ASGI server that runs FastAPI
+# Like how Streamlit ran your app before,
+# Uvicorn runs FastAPI
+uvicorn==0.29.0
+
+# CORS middleware — allows React (port 3000)
+# to talk to FastAPI (port 8000)
+# Without this, browser blocks all API calls
+python-multipart==0.0.9
+
+# Data processing (same as before)
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.5.0
+
+# For returning proper JSON responses
+pydantic==2.7.1

@@ -1,0 +1,13 @@
+# Node
+node_modules/
+frontend/node_modules/
+
+# Python
+backend/venv/
+__pycache__/
+
+# Environment files
+.env
+
+# VS Code
+.vscode/
